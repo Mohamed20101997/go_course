@@ -1,0 +1,8 @@
+package main
+
+import "fmt"
+
+func main() { // this is the entry point of the program
+	fmt.Println("Hello, World!")
+}
+
